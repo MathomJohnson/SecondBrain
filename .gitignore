@@ -1,0 +1,10 @@
+# Exclude raw source documents — personal files (PDFs, emails, images)
+# Wiki pages in wiki/ are safe to commit; raw originals are not
+raw/
+
+# Obsidian workspace files
+.obsidian/
+
+# OS files
+.DS_Store
+Thumbs.db
